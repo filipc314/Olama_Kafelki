@@ -1,0 +1,8 @@
+.python/
+.venv*/
+.ollama/
+__pycache__/
+models/
+wyniki/
+filmik3.mp4
+filmik5.mp4
